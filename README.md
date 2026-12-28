@@ -27,7 +27,7 @@ It finds a bug, fixes it, runs the tests and reviews its own change, in about 50
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [Crypto Exchange](https://github.com/shivampatel304/Exness---Trading-Platform) | Accounts and secure sign-in work today. Trading is next. | TypeScript, Express, PostgreSQL, React |
+| [Crypto Exchange](https://github.com/shivampatel304/Exness---Trading-Platform) | Accounts and sign-in work today. Trading is next. | TypeScript, Express, PostgreSQL, React |
 | [WebRTC Video Call](https://github.com/shivampatel304/WebRTC-VideoCall-App) | Video calls directly between browsers. | React, WebRTC, Socket.io |
 
 **Building now:** a voice agent that takes restaurant orders and checks every detail before saving them.
