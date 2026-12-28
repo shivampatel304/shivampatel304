@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Shivam
 
-<!--
-**shivampatel304/shivampatel304** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack and AI engineer in Toronto. At work I build AI agents, MCP servers and the products around them. Here I build things from scratch to understand how they work, then explain them simply.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Coding Agent Harness](https://github.com/shivampatel304/coding_agent_harness)**: a terminal coding agent in about 500 lines of TypeScript, with no agent framework. One agent writes the fix, one runs the tests and one reviews the change. It asks before it edits a file or runs a command.
+
+**[Crypto Exchange](https://github.com/shivampatel304/Exness---Trading-Platform)** (in progress): accounts and sign-in work today, with Express, PostgreSQL and React. Trading comes next.
+
+**[WebRTC Video Call](https://github.com/shivampatel304/WebRTC-VideoCall-App)**: video calls between browsers, with a small Socket.io server that connects the two sides.
+
+## Building now
+
+A voice agent that takes restaurant orders and checks every detail before saving them.
+
+## Tools I use
+
+TypeScript, Python, React, Node.js, PostgreSQL, Docker, AWS
+
+## Find me
+
+[Website](https://craftedbyshivam.com) · [LinkedIn](https://www.linkedin.com/in/shivampatel0304) · [X](https://x.com/ShivamP80568736) · shivampatel0304@gmail.com
