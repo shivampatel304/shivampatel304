@@ -20,4 +20,4 @@ TypeScript, Python, React, Node.js, PostgreSQL, Docker, AWS
 
 ## Find me
 
-[Website](https://craftedbyshivam.com) · [LinkedIn](https://www.linkedin.com/in/shivampatel0304) · [X](https://x.com/ShivamP80568736) · shivampatel0304@gmail.com
+[Website](https://craftedbyshivam.com) · [LinkedIn](https://www.linkedin.com/in/shivampatel0304) · [X](https://x.com/shivampatel_dev) · shivampatel0304@gmail.com
