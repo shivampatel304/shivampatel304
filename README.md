@@ -4,7 +4,7 @@ I build AI agents, MCP servers and the full products around them. I have 3+ year
 
 **Open to:** AI engineer, applied AI, forward deployed engineer and full-stack roles, in Toronto or remote.
 
-**[Email me](mailto:shivampatel0304@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/shivampatel0304)** · **[X](https://x.com/shivampatel_dev)** · **[Website](https://craftedbyshivam.com)**
+**[Email me](mailto:shivampatel0304@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/shivampatel0304)** · **[X](https://x.com/ShivamPatel100X)** · **[Website](https://craftedbyshivam.com)**
 
 ## Featured: a coding agent from scratch
 
@@ -15,7 +15,7 @@ It finds a bug, fixes it, runs the tests and reviews its own change, in about 50
 - **Safe by design:** each agent gets only the tools it needs, and nothing is edited or run without your approval.
 - **Built for long sessions:** old history is summarized before it fills the model's context.
 
-**[See the code](https://github.com/shivampatel304/coding_agent_harness)** · **[Watch the 40-second demo](https://x.com/shivampatel_dev/status/2137655383086838073)**
+**[See the code](https://github.com/shivampatel304/coding_agent_harness)** · **[Watch the 40-second demo](https://x.com/ShivamPatel100X/status/2137655383086838073)**
 
 ## What I've built at work
 
